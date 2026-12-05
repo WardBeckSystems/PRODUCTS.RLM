@@ -1,0 +1,69 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "RLM2-M1",
+   "name": "Eyebrow Front Panel",
+   "catalogue": "EYEBROW FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M2",
+   "name": "Eyebrow Rear Panel",
+   "catalogue": "EYEBROW REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M3",
+   "name": "Eyebrow Top Cover",
+   "catalogue": "EYEBROW TOP COVER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M4",
+   "name": "Eyebrow Bottom Cover",
+   "catalogue": "EYEBROW BOTTOM COVER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M5",
+   "name": "Left/Right Side Panel",
+   "catalogue": "LEFT/RIGHT SIDE PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M6",
+   "name": "Seucring Angle",
+   "catalogue": "SECURING ANGLE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM2-M7",
+   "name": "Display Lens",
+   "catalogue": "DISPLAY LENS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM2"
+  },
+  {
+   "part": "RLM24-1M5",
+   "name": "Left/Right Side Plate",
+   "catalogue": "LEFT/RIGHT SIDE PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RLM24"
+  }
+ ]
+}
